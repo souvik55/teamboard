@@ -1,0 +1,6 @@
+{
+  "name": "TeamBoard",
+  "description": "Multi-tenant collaborative project management workspace with real-time Kanban, CRDT document editing, event-driven notifications, and Gemini AI planning & RAG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
